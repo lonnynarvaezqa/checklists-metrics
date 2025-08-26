@@ -1,0 +1,5 @@
+Métrica,Baseline,Actual,Delta,Nota
+Smoke (min),45,9,-36,Paralelización + esperas explícitas
+Incidentes críticos/mes,8,5,-37%,UAT + riesgos
+Re-aperturas UAT,25%,18%,-28%,Criterios medibles
+Flakiness,12%,3%,-9 pp,Datos controlados
